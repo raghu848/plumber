@@ -302,3 +302,5 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 @media(min-width:992px){.banner-one{padding-bottom:110px}}
 @media(max-width:991px){.banner-one .lv-box .content{padding:50px 0 20px}.sm8-hero-clip{height:640px}.sm8-hero-frame{height:870px}}
 @media(max-width:575px){.banner-one .lv .lv-sub{font-size:17px}.banner-one .lv .lv-cta{flex-direction:column}.banner-one .lv .lv-btn{width:100%}}
+.banner-one .lv .lv-eyebrow{display:inline-block;margin:0 0 16px;padding:8px 16px;font-size:14px;font-weight:700;line-height:1.4;letter-spacing:.3px;color:#fff;background:rgba(29,136,208,.9);border-radius:30px}
+@media(max-width:575px){.banner-one .lv .lv-eyebrow{font-size:12.5px;padding:7px 12px;border-radius:14px}}
