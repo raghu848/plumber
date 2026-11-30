@@ -280,3 +280,25 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 @media (min-width:768px){.main-footer .info-widget .info{grid-template-columns:1fr 1fr 1.35fr}}
 .main-footer .info-widget .info li .email a{font-size:14px;overflow-wrap:normal;word-break:normal}
 .main-footer .widget-title h2{font-size:20px!important}
+
+/* hero v3 (matches live site layout) */
+.banner-one .lv-box{height:auto;min-height:0;display:block}
+.banner-one .lv-box .content{display:block;padding:80px 0 60px}
+.banner-one .lv .lv-sub{font-size:20px;font-weight:500;line-height:1.4;color:#fff;margin:0 0 14px}
+.banner-one .lv .lv-h1{font-size:clamp(34px,4.6vw,64px);line-height:1.12;font-weight:700;color:#fff;margin:0 0 18px;text-transform:none;opacity:1;transform:none}
+.banner-one .lv .lv-desc{max-width:560px;margin:0 0 20px;font-size:15px;line-height:1.7;color:#fff}
+.banner-one .lv .lv-points{margin:0 0 30px;padding:0;list-style:none}
+.banner-one .lv .lv-points li{display:flex;align-items:center;gap:10px;margin:0 0 8px;padding:0;font-size:16px;line-height:1.4;color:#fff}
+.banner-one .lv .lv-points img{flex:0 0 24px;width:24px!important;height:24px;margin:0}
+.banner-one .lv .lv-cta{display:flex;flex-wrap:wrap;gap:14px}
+.banner-one .lv .lv-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:transparent;border:1px dashed rgba(255,255,255,.85);transition:background .2s,color .2s}
+.banner-one .lv .lv-btn-call{background:#081739;border:1px solid #081739}
+.banner-one .lv .lv-btn:hover{background:#1d88d0;border-color:#1d88d0;color:#fff}
+.sm8-hero{background:#fff;border-radius:6px;overflow:hidden}
+.sm8-hero-clip{height:450px;overflow:hidden;position:relative}
+.sm8-hero-frame{display:block;width:100%;height:680px;border:0;margin-top:-230px}
+.sm8-hero-call{margin:0;padding:8px 12px;font-size:13px;color:#333;background:#f3f6fa;text-align:center}
+.sm8-hero-call a{color:#0d6efd;font-weight:700}
+@media(min-width:992px){.banner-one{padding-bottom:110px}}
+@media(max-width:991px){.banner-one .lv-box .content{padding:50px 0 20px}.sm8-hero-clip{height:640px}.sm8-hero-frame{height:870px}}
+@media(max-width:575px){.banner-one .lv .lv-sub{font-size:17px}.banner-one .lv .lv-cta{flex-direction:column}.banner-one .lv .lv-btn{width:100%}}
