@@ -224,3 +224,5 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 .g-recaptcha{min-height:78px}
 
 :where(img[width][height]){height:auto}
+
+@media(max-width:767px){.modal_c-butt{left:6px!important;bottom:62px!important;opacity:.9}.mobile-gle-review{width:34px!important}}
