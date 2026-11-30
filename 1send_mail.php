@@ -53,8 +53,8 @@ function recaptchaValid($recaptchaResponse) {
             $_mail->Port = 465; 
             $_mail->From = $_secrets['smtp_user']; 
             $_mail->FromName = "Hydrolink Plumbing"; 
-            $_mail->addReplyTo('info@hydrolinkplumbing.com.au');
-            $_mail->addAddress('info@hydrolinkplumbing.com.au');
+            $_mail->addReplyTo('admin@hydrolinkplumbing.com.au');
+            $_mail->addAddress('admin@hydrolinkplumbing.com.au');
             $_mail->addCC($email);
     		$_mail->isHTML(true); 
     		$_mail->Subject = $subject; 
@@ -72,7 +72,7 @@ function recaptchaValid($recaptchaResponse) {
 	}
 
 if(!empty($_POST)) {
-	$to= 'info@hydrolinkplumbing.com.au';
+	$to= 'admin@hydrolinkplumbing.com.au';
 	$website = 'Hydrolink Plumbing';
 	if((isset($_POST['recaptchaResponse'])) &&  (!empty(recaptchaValid($_POST['recaptchaResponse'])))) {
 	

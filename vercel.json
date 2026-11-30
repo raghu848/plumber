@@ -41,6 +41,21 @@
   ],
   "redirects": [
     {
+      "source": "/gas-fitters-sydney.(html|php)",
+      "destination": "/gas-filter.html",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-shower-drain-sydney.(html|php)",
+      "destination": "/shower-drains.html",
+      "permanent": true
+    },
+    {
+      "source": "/common-places-you-might-find-asbestos-in-your-home.html",
+      "destination": "/blogs.html",
+      "permanent": true
+    },
+    {
       "source": "/plumber-abbotsbury.html",
       "destination": "/areas.html",
       "permanent": true
