@@ -101,3 +101,23 @@
     send('generate_lead', { form_location: where(d.form || document.body) === 'page_body' ? 'page_form' : where(d.form), form_service: d.service || '(not_set)' });
   });
 })();
+
+/* Mobile: lift the Sophiie chat launcher above the sticky "Call Now" bar and make it a little smaller. */
+(function () {
+  var tries = 0;
+  function fix() {
+    var host = document.getElementById('sophiie-chat');
+    var sr = host && host.shadowRoot;
+    if (sr) {
+      if (!sr.getElementById('hl-chat-fix')) {
+        var st = document.createElement('style');
+        st.id = 'hl-chat-fix';
+        st.textContent = '@media(max-width:991px){button.fixed{bottom:calc(84px + env(safe-area-inset-bottom))!important;width:48px!important;height:48px!important;min-width:48px!important;padding:0!important}button.fixed svg,button.fixed img{width:24px!important;height:24px!important}}';
+        sr.appendChild(st);
+      }
+      return;
+    }
+    if (++tries < 120) setTimeout(fix, 500);
+  }
+  fix();
+})();
