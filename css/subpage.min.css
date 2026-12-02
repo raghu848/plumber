@@ -277,3 +277,39 @@ form.il-quote .g-recaptcha{min-height:78px}
 .main-footer .info-widget .info li .email a{font-size:14px;overflow-wrap:normal;word-break:normal}
 .main-footer .widget-title h2{font-size:20px!important}
 @media(max-width:991px){#deskgroupbtn{bottom:calc(150px + env(safe-area-inset-bottom))!important;right:10px!important;gap:8px}}
+.dl{padding:44px 0;background:#f3f5f9}
+.dl-wrap{max-width:1100px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(8,23,57,.08)}
+.dl-head{background:#1d6fb0;color:#fff;padding:26px 26px 22px}
+.dl-badge{display:inline-block;background:#ffc93c;color:#4a3300;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:5px 11px;border-radius:20px}
+.dl-head h2{color:#fff;font-size:34px;line-height:1.2;font-weight:800;margin:12px 0 14px;text-align:left}
+.dl-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 14px;padding:0}
+.dl-chips li{background:rgba(255,255,255,.18);color:#fff;font-size:14px;font-weight:600;padding:6px 12px;border-radius:8px;list-style:none;margin:0}
+.dl-rate{margin:0;color:#fff;font-size:15px}.dl-rate span{color:#ffc93c;letter-spacing:2px}
+.dl-body{padding:24px 26px 8px;background:#f3f5f9}
+.dl-label{margin:6px 0 12px;font-size:13px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#4a5568;text-align:left}
+.dl-top{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.dl-card{background:#fff;border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:0 1px 3px rgba(8,23,57,.08)}
+.dl-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.dl-card h3{font-size:20px;font-weight:800;color:#081739;margin:0 0 4px;text-align:left}
+.dl-card p{font-size:14px;line-height:1.45;color:#4a5568;margin:0;text-align:left}
+.dl-price{font-size:34px;font-weight:800;color:#1d6fb0;line-height:1;text-align:right;white-space:nowrap}
+.dl-price small{display:block;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#4a5568;margin-bottom:4px}
+.dl-btn{display:block;text-align:center;background:#1d6fb0;color:#fff!important;font-weight:700;font-size:15px;padding:13px 14px;border-radius:9px;text-decoration:none}
+.dl-btn:hover{background:#155a91}
+.dl-btn-out{background:#fff;color:#1d6fb0!important;border:2px solid #1d6fb0;padding:10px 12px}
+.dl-btn-out:hover{background:#eaf3fb}
+.dl-btn-gold{background:#ffc93c;color:#3a2a00!important}.dl-btn-gold:hover{background:#f0b928}
+.dl-xmas{background:#0f2342}
+.dl-xmas h3{color:#fff}.dl-xmas p{color:#c8d2e4}.dl-xmas .dl-price{color:#ffc93c}.dl-xmas .dl-badge{align-self:flex-start}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}
+.dl-mini{background:#fff;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 3px rgba(8,23,57,.08);text-align:left}
+.dl-mini small{font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:#4a5568}
+.dl-big{font-size:32px;font-weight:800;color:#1d6fb0;line-height:1.1}.dl-big.dl-green{color:#1e7e34}
+.dl-mini h3{font-size:16px;font-weight:700;color:#081739;margin:0 0 8px;flex:1;text-align:left}
+.dl-pm{background:#fff;border-radius:12px;padding:16px 18px;margin-bottom:16px}
+.dl-pm h3{font-size:16px;font-weight:700;color:#081739;margin:0 0 4px;text-align:left}.dl-pm p{margin:0;font-size:14px;color:#4a5568;text-align:left}
+.dl-fine{font-size:12.5px;line-height:1.55;color:#5a6577;margin:0 0 18px;text-align:left}
+.dl-call{display:block;text-align:center;background:#1e7e34;color:#fff!important;font-size:20px;font-weight:700;padding:18px;text-decoration:none}
+.dl-call:hover{background:#17652a}
+@media(max-width:991px){.dl-top{grid-template-columns:1fr}.dl-grid{grid-template-columns:1fr 1fr}.dl-head h2{font-size:28px}}
+@media(max-width:575px){.dl{padding:20px 0}.dl-head,.dl-body{padding-left:16px;padding-right:16px}.dl-head h2{font-size:25px}.dl-grid{gap:12px}.dl-mini{padding:14px}.dl-big{font-size:28px}}
