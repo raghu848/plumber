@@ -238,3 +238,4 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 @media (min-width:768px){.main-footer .info-widget .info{grid-template-columns:1fr 1fr 1.35fr}}
 .main-footer .info-widget .info li .email a{font-size:14px;overflow-wrap:normal;word-break:normal}
 .main-footer .widget-title h2{font-size:20px!important}
+@media(max-width:991px){#deskgroupbtn{bottom:calc(150px + env(safe-area-inset-bottom))!important;right:10px!important;gap:8px}}
