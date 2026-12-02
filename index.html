@@ -1150,7 +1150,39 @@ function gtag_report_conversion(url) {
       "areaServed": [
         {
           "@type": "City",
-          "name": "Sydney"
+          "name": "Parramatta"
+        },
+        {
+          "@type": "City",
+          "name": "Westmead"
+        },
+        {
+          "@type": "City",
+          "name": "Castle Hill"
+        },
+        {
+          "@type": "City",
+          "name": "Baulkham Hills"
+        },
+        {
+          "@type": "City",
+          "name": "Kellyville"
+        },
+        {
+          "@type": "City",
+          "name": "Rouse Hill"
+        },
+        {
+          "@type": "City",
+          "name": "Carlingford"
+        },
+        {
+          "@type": "City",
+          "name": "Epping"
+        },
+        {
+          "@type": "City",
+          "name": "Ryde"
         },
         {
           "@type": "AdministrativeArea",
@@ -1172,7 +1204,19 @@ function gtag_report_conversion(url) {
         "https://www.instagram.com/hydrolinkplumbing/",
         "https://www.youtube.com/channel/UCC-cqGEITBx8v3pJaRrqz6g",
         "https://twitter.com/hydrolinkplumbi/"
-      ]
+      ],
+      "priceRange": "$$",
+      "taxID": "46 669 298 668",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -33.8176381,
+        "longitude": 150.9732376
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "license",
+        "name": "NSW Plumbing & Gas Licence 265578C"
+      }
     },
     {
       "@type": "WebSite",
@@ -1202,7 +1246,7 @@ function gtag_report_conversion(url) {
 }
 </script>
  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18159197420');</script>
- <meta name="geo.region" content="AU-NSW" /><meta name="geo.placename" content="Parramatta" /><meta name="geo.position" content="-33.8157;151.0031" /><meta name="ICBM" content="-33.8157, 151.0031" /></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W34DWF5W"
+ <meta name="geo.region" content="AU-NSW" /><meta name="geo.placename" content="Parramatta" /><meta name="geo.position" content="-33.8176381;150.9732376" /><meta name="ICBM" content="-33.8176381, 150.9732376" /></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W34DWF5W"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div class="page-wrapper"><div class="preloader"><div class="icon"></div></div><header class="main-header"><div class="header-top"><div class="mobile-pulse"><span class="mx-md-3 mr-2 ml-1 bg-success pulse rounded-circle d-inline-block mbt-op"></span><p class="pulse-p mb-o">We're Open</p></div><div class="auto-container"><div class="inner clearfix"><div class="top-left"><div class="top-links"><ul class="clearfix"><li><span class="icon flaticon-fast"></span>Mon-Sun: <strong class="rendomcolortxt">24 Hours Emergency Service Available</strong></li><li><a href="mailto:admin@hydrolinkplumbing.com.au" translate="no"><span class="icon flaticon-envelope-1"></span>admin<span class="at"></span>hydrolinkplumbing.com.au</a></li><li class="hy-d-flex"><span class="mx-md-3 mr-2 ml-1 bg-success pulse rounded-circle d-inline-block hy-mt-5"></span><p class="pulse-p">We're Open</p></li><li><div id="digital-clock"></div></li></ul></div></div><div class="top-right"><div class="il-lang" translate="no"></div><div class="social-links"><ul class="clearfix"><li><a href="https://www.facebook.com/hydrolinkplumbing/" target="_blank" rel="noopener noreferrer" aria-label="Hydrolink Plumbing on Facebook"><span class="fab fa-facebook-f" aria-hidden="true"></span></a></li><li class="hy-social-link-li-padd"><a href="https://www.instagram.com/hydrolinkplumbing/" target="_blank" rel="noopener noreferrer" aria-label="Hydrolink Plumbing on Instagram"><span class="fab fa-instagram" aria-hidden="true"></span></a></li><li><a href="https://www.youtube.com/channel/UCC-cqGEITBx8v3pJaRrqz6g" target="_blank" rel="noopener noreferrer" aria-label="Hydrolink Plumbing on YouTube"><span class="fab fa-youtube" aria-hidden="true"></span></a></li></ul></div></div></div></div></div><div class="header-upper"><div class="auto-container"><div class="inner-container clearfix"><div class="logo-box"><div class="logo"><a href="/" title="Hydrolink Plumbing"><img src="img/logo.webp?v=2" width="175" height="90" alt="Hydrolink Plumbing logo" fetchpriority="high" decoding="async" /></a></div></div><div class="other-links clearfix"><div class="info hy-other-links-pad-1"><div class="five-star-reviews"><div class="fb-review"><a href="https://www.serviceseeking.com.au/profile/226430-sam-hydrolink-plumbing" title="Service Seeking Sydney" target="_blank" rel="noopener"><ul class="reviews-ul"><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li></ul><img class="review-im" src="img/service-seeking.webp" width="65" height="65" alt="ServiceSeeking reviews" decoding="async" /><p>5 Star Reviews</p></a></div></div></div><div class="info hy-other-links-pad-2"><div class="five-star-reviews"><div class="fb-review"><a href="https://hipages.com.au/connect/hydrolinkplumbing" title="hi Pages Sydney" target="_blank" rel="noopener"><ul class="reviews-ul"><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li><li><img src="img/star.webp" width="24" height="24" alt="" decoding="async" /></li></ul><img class="review-im" src="img/hi-pages.webp" width="65" height="65" alt="hipages reviews" decoding="async" /><p>5 Star Reviews</p></a></div></div></div><div class="info hy-other-links-pad-2"><div class="five-star-reviews"><div class="fb-review"><a
  href="https://www.google.com/maps/place/Hydrolink+Plumbing+%26+Gas+Heater+Services+Sydney/@-33.8176381,150.9732376,15z/data=!4m5!3m4!1s0x0:0xa01aba37661942fe!8m2!3d-33.8176381!4d150.9732376"
  title="Hydrolink Plumbing Sydney"
