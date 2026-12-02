@@ -5,14 +5,6 @@
     {
       "source": "/",
       "destination": "/index.html"
-    },
-    {
-      "source": "/index.php",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/:path*.php",
-      "destination": "/:path*.html"
     }
   ],
   "headers": [
@@ -42,3357 +34,4317 @@
   "redirects": [
     {
       "source": "/gas-fitters-sydney.(html|php)",
-      "destination": "/gas-filter.html",
+      "destination": "/gas-filter",
       "permanent": true
     },
     {
       "source": "/blocked-shower-drain-sydney.(html|php)",
-      "destination": "/shower-drains.html",
+      "destination": "/shower-drains",
       "permanent": true
     },
     {
       "source": "/common-places-you-might-find-asbestos-in-your-home.html",
-      "destination": "/blogs.html",
+      "destination": "/blogs",
       "permanent": true
     },
     {
       "source": "/plumber-abbotsbury.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-abbotsbury",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-ashfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-ashfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-asquith.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-asquith",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-austral.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-austral",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bankstown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bankstown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-blacktown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-blacktown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bondi.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bondi",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bonnyrigg.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bonnyrigg",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bringelly.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bringelly",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bungarribee.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-bungarribee",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cabramatta-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cabramatta-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cabramatta.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cabramatta",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-camberland-reach.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-camberland-reach",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-carramar.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-carramar",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cecil-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cecil-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-chatswood.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-chatswood",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cobbitty.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-cobbitty",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-eastern-creek.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-eastern-creek",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-ebenezer.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-ebenezer",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-fairfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-fairfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-girraween.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-girraween",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-gledswood-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-gledswood-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-gordon.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-gordon",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-gregory-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-gregory-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-greystanes.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-greystanes",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-grose-vale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-grose-vale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-grose-wold.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-grose-wold",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-guildford-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-guildford-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-guildford.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-guildford",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-hornsby.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-hornsby",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-huntingwood.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-huntingwood",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-jamisontown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-jamisontown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-killara.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-killara",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-kingswood.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-kingswood",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-kurmond.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-kurmond",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-kurrajong-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-kurrajong-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-lansdowne.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-lansdowne",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-lansvale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-lansvale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-liverpool.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-liverpool",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-maroota.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-maroota",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-merrylands-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-merrylands-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-merrylands.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-merrylands",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-minchinbury.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-minchinbury",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-mulgoa.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-mulgoa",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-newtown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-newtown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-north-sydney.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-north-sydney",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-northmead.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-northmead",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-old-guildford.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-old-guildford",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-pemulwuy.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-pemulwuy",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-pendle-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-pendle-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-penrith.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-penrith",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-prospect.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-prospect",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-richmond-st.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-richmond-st",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-rooty-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-rooty-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-rossmore.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-rossmore",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-sackville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-sackville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-seven-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-seven-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-smithfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-smithfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-south-maroota.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-south-maroota",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-south-wentworthville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-south-wentworthville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-south-windsor.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-south-windsor",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-toongabbie.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-toongabbie",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wahroonga.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wahroonga",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wallacia.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wallacia",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-warragamba.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-warragamba",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wentworthville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wentworthville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-werrington.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-werrington",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-westleigh.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-westleigh",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wetherill-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wetherill-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wilberforce.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-wilberforce",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-windsor.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-windsor",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-woodville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumber-woodville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-abbotsbury.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-abbotsbury",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-abbotsford.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-abbotsford",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-acacia-gardens.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-acacia-gardens",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-agnes-banks.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-agnes-banks",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-airds.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-airds",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-alexandria.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-alexandria",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-allambie-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-allambie-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-allawah.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-allawah",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ambarvale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ambarvale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-annandale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-annandale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-annangrove.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-annangrove",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-arcadia.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-arcadia",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-arncliffe.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-arncliffe",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-arndell-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-arndell-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-artarmon.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-artarmon",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ashbury.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ashbury",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ashcroft.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ashcroft",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ashfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ashfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-asquith.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-asquith",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-auburn.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-auburn",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-austral.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-austral",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-avalon.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-avalon",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-badgerys-creek.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-badgerys-creek",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balgowlah-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balgowlah-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balgowlah.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balgowlah",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balmain-east.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balmain-east",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balmain.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balmain",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balmoral.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-balmoral",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-banksia.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-banksia",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-banksmeadow.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-banksmeadow",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bankstown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bankstown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-barangaroo.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-barangaroo",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-barden-ridge.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-barden-ridge",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bardwell-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bardwell-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bardwell-valley.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bardwell-valley",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bass-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bass-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-baulkham-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-baulkham-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bayview.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bayview",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beacon-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beacon-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beaconsfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beaconsfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beaumont-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beaumont-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beauty-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beauty-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-becketts-forest.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-becketts-forest",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beecroft.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beecroft",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-belfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-belfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bella-vista.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bella-vista",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bellevue-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bellevue-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-belmore.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-belmore",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-belrose.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-belrose",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berala.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berala",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berkshire-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berkshire-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra-creek.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra-creek",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra-waters.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra-waters",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berowra",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berrilee.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-berrilee",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beverly-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beverly-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beverly-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-beverly-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bexley-north.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bexley-north",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bexley.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bexley",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bickley-vale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bickley-vale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bidwill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bidwill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bilgola.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bilgola",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-birchgrove.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-birchgrove",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-birrong.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-birrong",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blackett.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blackett",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blacktown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blacktown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blair-athol.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blair-athol",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blairmount.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blairmount",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blakehurst.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blakehurst",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bligh-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bligh-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blue-mountains.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-blue-mountains",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bondi-beach.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bondi-beach",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bondi-junction.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bondi-junction",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bondi.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bondi",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bonnet-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bonnet-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bonnyrigg-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bonnyrigg-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bonnyrigg.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bonnyrigg",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bossley-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-bossley-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-botany.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-botany",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-camellia.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-camellia",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cammeray.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cammeray",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-campbelltown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-campbelltown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-camperdown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-camperdown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-campsie.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-campsie",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canada-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canada-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canley-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canley-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canley-vale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canley-vale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canoelands.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canoelands",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canterbury.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-canterbury",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-caringbah-south.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-caringbah-south",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-caringbah.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-caringbah",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carlingford.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carlingford",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carlton.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carlton",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carnes-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carnes-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carramar.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carramar",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carss-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-carss-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cartwright.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cartwright",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castle-cove.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castle-cove",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castle-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castle-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castlecrag.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castlecrag",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castlereagh.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-castlereagh",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-casula.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-casula",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-catherine-field.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-catherine-field",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cattai.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cattai",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cawdor.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cawdor",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cecil-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cecil-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cecil-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cecil-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-centennial-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-centennial-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chatswood-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chatswood-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chatswood.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chatswood",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cheltenham.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cheltenham",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cherrybrook.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-cherrybrook",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chester-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chester-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chifley.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chifley",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chippendale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chippendale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chipping-norton.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chipping-norton",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chiswick.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chiswick",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chullora.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-chullora",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-church-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-church-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-daceyville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-daceyville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dangar-island.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dangar-island",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-darling-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-darling-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-darlinghurst.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-darlinghurst",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-darlington.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-darlington",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-davidson.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-davidson",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dawes-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dawes-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dean-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dean-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dee-why.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dee-why",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denham-court.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denham-court",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denistone-east.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denistone-east",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denistone-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denistone-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denistone.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-denistone",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dharruk.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dharruk",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dolans-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dolans-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dolls-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dolls-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-doonside.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-doonside",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-double-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-double-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dover-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dover-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-drummoyne.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-drummoyne",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-duffys-forest.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-duffys-forest",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dulwich-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dulwich-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dundas-valley.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dundas-valley",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dundas.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dundas",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dunheved.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dunheved",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dural.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-dural",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eagle-vale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eagle-vale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-earlwood.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-earlwood",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-gordon.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-gordon",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-killara.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-killara",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-lindfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-lindfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-ryde.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-east-ryde",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastern-creek.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastern-creek",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastgardens.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastgardens",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastlakes.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastlakes",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastwood.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-eastwood",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-edensor-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-edensor-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-edgecliff.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-edgecliff",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-edmondson-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-edmondson-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-elanora.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-elanora",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-elderslie.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-elderslie",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-elizabeth-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-elizabeth-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-emerton.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-emerton",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-emu-plains.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-emu-plains",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-erskine-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-erskine-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-glenmore-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-glenmore-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-glossodia.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-glossodia",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-granville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-granville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-greenfield-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-greenfield-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-guildford-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-guildford-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-gymea-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-gymea-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-harrington-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-harrington-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hawkesbury-river.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hawkesbury-river",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-heathcote.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-heathcote",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hills-district.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hills-district",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hobartville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hobartville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-holsworthy.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-holsworthy",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-homebush-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-homebush-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-homebush-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-homebush-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-horningsea-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-horningsea-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hunters-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hunters-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-huntleys-cove.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-huntleys-cove",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hurlstone-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hurlstone-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hurstville-grove.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-hurstville-grove",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ingleburn.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ingleburn",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-jamisontown.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-jamisontown",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-jannali.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-jannali",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kangaroo-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kangaroo-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kellyville-ridge.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kellyville-ridge",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kensington.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kensington",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kingswood-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kingswood-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kirrawee.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kirrawee",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kogarah-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kogarah-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ku-ring-gai-chase.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ku-ring-gai-chase",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kyle-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-kyle-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-la-perouse.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-la-perouse",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lane-cove-north.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lane-cove-north",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lane-cove-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lane-cove-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lavender-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lavender-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-leets-vale.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-leets-vale",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-leppington.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-leppington",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lethbridge-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lethbridge-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-liberty-grove.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-liberty-grove",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-linley-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-linley-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-londonderry.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-londonderry",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lower-hawkesbury.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-lower-hawkesbury",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-luddenham.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-luddenham",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-macquarie-fields.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-macquarie-fields",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-macquarie-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-macquarie-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-marayong.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-marayong",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-maroota.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-maroota",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-marrickville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-marrickville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-marsfield.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-marsfield",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-mcgraths-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-mcgraths-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-mcmahons-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-mcmahons-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-merrylands-west.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-merrylands-west",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-merrylands.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-merrylands",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-minto-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-minto-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-mount-kuring-gai.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-mount-kuring-gai",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-north-wahroonga.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-north-wahroonga",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-northern-suburbs.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-northern-suburbs",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-northmead.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-northmead",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-oakhurst.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-oakhurst",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-old-toongabbie.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-old-toongabbie",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-osborne-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-osborne-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-oyster-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-oyster-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-padstow-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-padstow-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-panania.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-panania",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-peakhurst-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-peakhurst-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-quakers-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-quakers-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-queenscliff.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-queenscliff",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ramsgate-beach.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ramsgate-beach",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-regents-park.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-regents-park",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-revesby-heights.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-revesby-heights",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-richmond.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-richmond",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-riverstone.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-riverstone",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-rodd-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-rodd-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-rooty-hill.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-rooty-hill",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-roseville-chase.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-roseville-chase",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-sackville-north.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-sackville-north",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-scheyville.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-scheyville",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-seaforth.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-seaforth",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-smeaton-grange.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-smeaton-grange",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-south-penrith.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-south-penrith",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-south-west-sydney.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-south-west-sydney",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-sylvania-waters.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-sylvania-waters",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-taren-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-taren-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-terrey-hills.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-terrey-hills",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ultimo.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-ultimo",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-vaucluse.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-vaucluse",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-voyager-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-voyager-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-wahroonga.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-wahroonga",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-waitara.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-waitara",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-wakeley.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-wakeley",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-warwick-farm.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-warwick-farm",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-waterloo.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-waterloo",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-watsons-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-watsons-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-wentworth-point.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-wentworth-point",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-yarrawarrah.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-yarrawarrah",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-yowie-bay.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-yowie-bay",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-zetland.html",
-      "destination": "/areas.html",
+      "destination": "/areas",
       "permanent": true
     },
     {
       "source": "/plumbing-service-in-zetland",
-      "destination": "/areas.html",
+      "destination": "/areas",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/5-things-you-can-do-to-prevent-a-blocked-drain-in-sydney.php",
+      "destination": "/5-things-you-can-do-to-prevent-a-blocked-drain-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/6-common-sydney-plumbing-issues-in-strata-properties.php",
+      "destination": "/6-common-sydney-plumbing-issues-in-strata-properties",
+      "permanent": true
+    },
+    {
+      "source": "/a-comprehensive-guide-to-choosing-the-right-sydney-plumbing-service.php",
+      "destination": "/a-comprehensive-guide-to-choosing-the-right-sydney-plumbing-service",
+      "permanent": true
+    },
+    {
+      "source": "/about.php",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/air-conditioning-installation-sydney.php",
+      "destination": "/air-conditioning-installation-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/amazing-sydney-plumbing-statistics-and-what-they-mean-for-you.php",
+      "destination": "/amazing-sydney-plumbing-statistics-and-what-they-mean-for-you",
+      "permanent": true
+    },
+    {
+      "source": "/appointment.php",
+      "destination": "/appointment",
+      "permanent": true
+    },
+    {
+      "source": "/areas.php",
+      "destination": "/areas",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-plumbing-sydney.php",
+      "destination": "/backflow-plumbing-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-prevention-sydney.php",
+      "destination": "/backflow-prevention-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-testing.php",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/bathroom-renovations.php",
+      "destination": "/bathroom-renovations",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-drains-in-sydney-causes-prevention-and-solutions.php",
+      "destination": "/blocked-drains-in-sydney-causes-prevention-and-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-toilet-drains-sydney.php",
+      "destination": "/blocked-toilet-drains-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/blogs.php",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/caravan-filter-systems.php",
+      "destination": "/caravan-filter-systems",
+      "permanent": true
+    },
+    {
+      "source": "/choosing-the-right-plumber-in-sydney-tips-and-considerations.php",
+      "destination": "/choosing-the-right-plumber-in-sydney-tips-and-considerations",
+      "permanent": true
+    },
+    {
+      "source": "/choosing-the-right-sydney-plumber-what-to-look-for.php",
+      "destination": "/choosing-the-right-sydney-plumber-what-to-look-for",
+      "permanent": true
+    },
+    {
+      "source": "/choosing-the-right-water-heater-for-your-sydney-home-gas-electric.php",
+      "destination": "/choosing-the-right-water-heater-for-your-sydney-home-gas-electric",
+      "permanent": true
+    },
+    {
+      "source": "/clear-drains.php",
+      "destination": "/clear-drains",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing-services-sydney.php",
+      "destination": "/commercial-plumbing-services-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing-sydney.php",
+      "destination": "/commercial-plumbing-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing.php",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/common-misconceptions-about-plumbing-debunking-myths-in-the-sydney-context.php",
+      "destination": "/common-misconceptions-about-plumbing-debunking-myths-in-the-sydney-context",
+      "permanent": true
+    },
+    {
+      "source": "/common-plumbing-repairs-every-homeowner-should-know.php",
+      "destination": "/common-plumbing-repairs-every-homeowner-should-know",
+      "permanent": true
+    },
+    {
+      "source": "/contact.php",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/dealing-with-blocked-drains-diy-solutions-professional-plumbers-in-sydney.php",
+      "destination": "/dealing-with-blocked-drains-diy-solutions-professional-plumbers-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-plumbing-services-sydney.php",
+      "destination": "/domestic-plumbing-services-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/drain-leaks.php",
+      "destination": "/drain-leaks",
+      "permanent": true
+    },
+    {
+      "source": "/efficient-plumbing-maintenance-sydney.php",
+      "destination": "/efficient-plumbing-maintenance-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/electric-hot-water-systems-sydney.php",
+      "destination": "/electric-hot-water-systems-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/electric-water.php",
+      "destination": "/electric-water",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumber-sydney.php",
+      "destination": "/emergency-plumber-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-services-in-sydney-what-to-expect-and-when-to-call.php",
+      "destination": "/emergency-plumbing-services-in-sydney-what-to-expect-and-when-to-call",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-services-in-sydney-what-you-need-to-know.php",
+      "destination": "/emergency-plumbing-services-in-sydney-what-you-need-to-know",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-sydney.php",
+      "destination": "/emergency-plumbing-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/emergency.php",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/fascinating-sydney-plumbing-facts-you-need-to-know.php",
+      "destination": "/fascinating-sydney-plumbing-facts-you-need-to-know",
+      "permanent": true
+    },
+    {
+      "source": "/filter-housings.php",
+      "destination": "/filter-housings",
+      "permanent": true
+    },
+    {
+      "source": "/five-most-annoying-plumbing-problems-and-their-solutions.php",
+      "destination": "/five-most-annoying-plumbing-problems-and-their-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/flawless-flow-sydney-premier-plumbing-services-keeping-your-pipes-in-prime-shape.php",
+      "destination": "/flawless-flow-sydney-premier-plumbing-services-keeping-your-pipes-in-prime-shape",
+      "permanent": true
+    },
+    {
+      "source": "/from-drips-to-damage-expert-plumbing-services-in-sydney-to-rescue-your-home.php",
+      "destination": "/from-drips-to-damage-expert-plumbing-services-in-sydney-to-rescue-your-home",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.php",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/gas-filter.php",
+      "destination": "/gas-filter",
+      "permanent": true
+    },
+    {
+      "source": "/gas-heater.php",
+      "destination": "/gas-heater",
+      "permanent": true
+    },
+    {
+      "source": "/gas-hot-water-system-sydney.php",
+      "destination": "/gas-hot-water-system-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/gas-leak-detection-sydney.php",
+      "destination": "/gas-leak-detection-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/gas-leak.php",
+      "destination": "/gas-leak",
+      "permanent": true
+    },
+    {
+      "source": "/gas-vs-electric-hot-water-some-key-questions-answered.php",
+      "destination": "/gas-vs-electric-hot-water-some-key-questions-answered",
+      "permanent": true
+    },
+    {
+      "source": "/gas-water.php",
+      "destination": "/gas-water",
+      "permanent": true
+    },
+    {
+      "source": "/good-plumbers-in-sydney-dont-always-come-easy.php",
+      "destination": "/good-plumbers-in-sydney-dont-always-come-easy",
+      "permanent": true
+    },
+    {
+      "source": "/google33769891a642d0e0.php",
+      "destination": "/google33769891a642d0e0",
+      "permanent": true
+    },
+    {
+      "source": "/google813966e799c28255.php",
+      "destination": "/google813966e799c28255",
+      "permanent": true
+    },
+    {
+      "source": "/grease-trap-installation-sydney.php",
+      "destination": "/grease-trap-installation-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/grease-trap.php",
+      "destination": "/grease-trap",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-leaks-sydney.php",
+      "destination": "/gutter-leaks-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/gutter-leaks.php",
+      "destination": "/gutter-leaks",
+      "permanent": true
+    },
+    {
+      "source": "/heat-pump-hot-water-system-sydney.php",
+      "destination": "/heat-pump-hot-water-system-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/heat-pump.php",
+      "destination": "/heat-pump",
+      "permanent": true
+    },
+    {
+      "source": "/hot-water-systems-sydney-repairs-installations.php",
+      "destination": "/hot-water-systems-sydney-repairs-installations",
+      "permanent": true
+    },
+    {
+      "source": "/hot-water.php",
+      "destination": "/hot-water",
+      "permanent": true
+    },
+    {
+      "source": "/how-sydney-plumbers-are-adapting-to-climate-change-challenges.php",
+      "destination": "/how-sydney-plumbers-are-adapting-to-climate-change-challenges",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-the-right-sydney-plumber-in-2023.php",
+      "destination": "/how-to-choose-the-right-sydney-plumber-in-2023",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-find-a-reliable-qualified-plumber-in-sydney.php",
+      "destination": "/how-to-find-a-reliable-qualified-plumber-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-maintain-your-stormwater-drain.php",
+      "destination": "/how-to-maintain-your-stormwater-drain",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-pick-the-right-kitchen-design-in-sydney.php",
+      "destination": "/how-to-pick-the-right-kitchen-design-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/hydro-jet-cleaning-benefits-and-warning-signs.php",
+      "destination": "/hydro-jet-cleaning-benefits-and-warning-signs",
+      "permanent": true
+    },
+    {
+      "source": "/irrigation-filter-systems.php",
+      "destination": "/irrigation-filter-systems",
+      "permanent": true
+    },
+    {
+      "source": "/kitchen-plumbing-essentials-ensuring-efficiency-and-functionality-in-your-sydney-home.php",
+      "destination": "/kitchen-plumbing-essentials-ensuring-efficiency-and-functionality-in-your-sydney-home",
+      "permanent": true
+    },
+    {
+      "source": "/kitchen-renovation-sydney.php",
+      "destination": "/kitchen-renovation-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/kitchen-renovation.php",
+      "destination": "/kitchen-renovation",
+      "permanent": true
+    },
+    {
+      "source": "/local-plumbing-codes-and-regulations-in-sydney.php",
+      "destination": "/local-plumbing-codes-and-regulations-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/main- water-filter.php",
+      "destination": "/main- water-filter",
+      "permanent": true
+    },
+    {
+      "source": "/main-water-filter.php",
+      "destination": "/main-water-filter",
+      "permanent": true
+    },
+    {
+      "source": "/our-work.php",
+      "destination": "/our-work",
+      "permanent": true
+    },
+    {
+      "source": "/pipe-relining-sydney.php",
+      "destination": "/pipe-relining-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/pipe-relining.php",
+      "destination": "/pipe-relining",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-baulkham-hills.php",
+      "destination": "/plumber-baulkham-hills",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-beaumont-hills.php",
+      "destination": "/plumber-beaumont-hills",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-beecroft.php",
+      "destination": "/plumber-beecroft",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-bella-vista.php",
+      "destination": "/plumber-bella-vista",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-box-hill.php",
+      "destination": "/plumber-box-hill",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-carlingford.php",
+      "destination": "/plumber-carlingford",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-castle-hill.php",
+      "destination": "/plumber-castle-hill",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-cheltenham.php",
+      "destination": "/plumber-cheltenham",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-cherrybrook.php",
+      "destination": "/plumber-cherrybrook",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-concord.php",
+      "destination": "/plumber-concord",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-denistone.php",
+      "destination": "/plumber-denistone",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-dundas-valley.php",
+      "destination": "/plumber-dundas-valley",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-dural.php",
+      "destination": "/plumber-dural",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-eastwood.php",
+      "destination": "/plumber-eastwood",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-epping.php",
+      "destination": "/plumber-epping",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-ermington.php",
+      "destination": "/plumber-ermington",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-gladesville.php",
+      "destination": "/plumber-gladesville",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-glenhaven.php",
+      "destination": "/plumber-glenhaven",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-glenwood.php",
+      "destination": "/plumber-glenwood",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-kellyville.php",
+      "destination": "/plumber-kellyville",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-macquarie-park.php",
+      "destination": "/plumber-macquarie-park",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-north-parramatta.php",
+      "destination": "/plumber-north-parramatta",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-north-rocks.php",
+      "destination": "/plumber-north-rocks",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-north-ryde.php",
+      "destination": "/plumber-north-ryde",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-norwest.php",
+      "destination": "/plumber-norwest",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-oatlands.php",
+      "destination": "/plumber-oatlands",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-parramatta.php",
+      "destination": "/plumber-parramatta",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-pennant-hills.php",
+      "destination": "/plumber-pennant-hills",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-putney.php",
+      "destination": "/plumber-putney",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-rhodes.php",
+      "destination": "/plumber-rhodes",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-rouse-hill.php",
+      "destination": "/plumber-rouse-hill",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-ryde.php",
+      "destination": "/plumber-ryde",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-silverwater.php",
+      "destination": "/plumber-silverwater",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-strathfield.php",
+      "destination": "/plumber-strathfield",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-sydney-olympic-park.php",
+      "destination": "/plumber-sydney-olympic-park",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-sydney.php",
+      "destination": "/plumber-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-wentworth-point.php",
+      "destination": "/plumber-wentworth-point",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-west-pennant-hills.php",
+      "destination": "/plumber-west-pennant-hills",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-west-ryde.php",
+      "destination": "/plumber-west-ryde",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-westmead.php",
+      "destination": "/plumber-westmead",
+      "permanent": true
+    },
+    {
+      "source": "/plumber-winston-hills.php",
+      "destination": "/plumber-winston-hills",
+      "permanent": true
+    },
+    {
+      "source": "/plumbers-sydney.php",
+      "destination": "/plumbers-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/plumbing-services-perfected-sydney-most-trusted-plumbers-make-a-splash.php",
+      "destination": "/plumbing-services-perfected-sydney-most-trusted-plumbers-make-a-splash",
+      "permanent": true
+    },
+    {
+      "source": "/plumbing-services-sydney.php",
+      "destination": "/plumbing-services-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/plumbing-warning-signs-you-should-never-ignore.php",
+      "destination": "/plumbing-warning-signs-you-should-never-ignore",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.php",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/rain-tank.php",
+      "destination": "/rain-tank",
+      "permanent": true
+    },
+    {
+      "source": "/rainwater-filter-Systems.php",
+      "destination": "/rainwater-filter-Systems",
+      "permanent": true
+    },
+    {
+      "source": "/reasons-why-you-need-expert-help-from-a-plumber-in-sydney.php",
+      "destination": "/reasons-why-you-need-expert-help-from-a-plumber-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/renovating-your-bathroom-essential-plumbing-considerations-for-sydney-homeowners.php",
+      "destination": "/renovating-your-bathroom-essential-plumbing-considerations-for-sydney-homeowners",
+      "permanent": true
+    },
+    {
+      "source": "/replacement-filter-cartridges.php",
+      "destination": "/replacement-filter-cartridges",
+      "permanent": true
+    },
+    {
+      "source": "/residential-plumbing-sydney.php",
+      "destination": "/residential-plumbing-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/residential-plumbing.php",
+      "destination": "/residential-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/residential-vs-commercial-plumbing-in-sydney.php",
+      "destination": "/residential-vs-commercial-plumbing-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/resolve-the-sydney-water-leak-issue-in-a-bathroom.php",
+      "destination": "/resolve-the-sydney-water-leak-issue-in-a-bathroom",
+      "permanent": true
+    },
+    {
+      "source": "/roof-plumbers-sydney.php",
+      "destination": "/roof-plumbers-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/say-goodbye-to-plumbing-woes-with-sydney-finest-plumbing-services.php",
+      "destination": "/say-goodbye-to-plumbing-woes-with-sydney-finest-plumbing-services",
+      "permanent": true
+    },
+    {
+      "source": "/service-terms.php",
+      "destination": "/service-terms",
+      "permanent": true
+    },
+    {
+      "source": "/services.php",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/shower-drains.php",
+      "destination": "/shower-drains",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-a-blocked-drain-you-shouldnt-ignore.php",
+      "destination": "/signs-of-a-blocked-drain-you-shouldnt-ignore",
+      "permanent": true
+    },
+    {
+      "source": "/sink-drains.php",
+      "destination": "/sink-drains",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.php",
+      "destination": "/sitemap",
+      "permanent": true
+    },
+    {
+      "source": "/solar-hot-water-system-sydney.php",
+      "destination": "/solar-hot-water-system-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/solar-system.php",
+      "destination": "/solar-system",
+      "permanent": true
+    },
+    {
+      "source": "/solving-the-plumbing-puzzle-unlocking-sydney-finest-plumbing-services.php",
+      "destination": "/solving-the-plumbing-puzzle-unlocking-sydney-finest-plumbing-services",
+      "permanent": true
+    },
+    {
+      "source": "/spares-&-fittings.php",
+      "destination": "/spares-&-fittings",
+      "permanent": true
+    },
+    {
+      "source": "/strata-plumbing.php",
+      "destination": "/strata-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/strata-property-managers.php",
+      "destination": "/strata-property-managers",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-backflow-testing.php",
+      "destination": "/sydney-backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-best-emergency-plumbers.php",
+      "destination": "/sydney-best-emergency-plumbers",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-best-plumbing-team.php",
+      "destination": "/sydney-best-plumbing-team",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-blocked-drain-specialists.php",
+      "destination": "/sydney-blocked-drain-specialists",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-commercial-plumbers.php",
+      "destination": "/sydney-commercial-plumbers",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-historic-homes-plumbing-challenges-and-solutions.php",
+      "destination": "/sydney-historic-homes-plumbing-challenges-and-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-plumbing-services-guide-finding-the-perfect-match-for-your-plumbing-needs.php",
+      "destination": "/sydney-plumbing-services-guide-finding-the-perfect-match-for-your-plumbing-needs",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-roof-plumbing-repairs-everything-you-need-to-know.php",
+      "destination": "/sydney-roof-plumbing-repairs-everything-you-need-to-know",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-sewer-inspection-how-it-works.php",
+      "destination": "/sydney-sewer-inspection-how-it-works",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-sustainable-plumbing-practices-eco-friendly-solutions.php",
+      "destination": "/sydney-sustainable-plumbing-practices-eco-friendly-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-top-notch-plumbing-services-experiencing-superior-quality-and-unmatched-reliability.php",
+      "destination": "/sydney-top-notch-plumbing-services-experiencing-superior-quality-and-unmatched-reliability",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-water-quality-how-it-impacts-your-plumbing-and-what-to-do-about-it.php",
+      "destination": "/sydney-water-quality-how-it-impacts-your-plumbing-and-what-to-do-about-it",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-water-restrictions-tips-for-conserving-water-at-home.php",
+      "destination": "/sydney-water-restrictions-tips-for-conserving-water-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/sydneys-commercial-plumbing-needs-services-for-businesses.php",
+      "destination": "/sydneys-commercial-plumbing-needs-services-for-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/tap-installation-sydney.php",
+      "destination": "/tap-installation-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/tap-repair.php",
+      "destination": "/tap-repair",
+      "permanent": true
+    },
+    {
+      "source": "/tapware.php",
+      "destination": "/tapware",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions.php",
+      "destination": "/terms-conditions",
+      "permanent": true
+    },
+    {
+      "source": "/the-advantages-of-hiring-licensed-plumbers-in-sydney.php",
+      "destination": "/the-advantages-of-hiring-licensed-plumbers-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/the-future-of-plumbing-technological-advancements-impacting-sydney-plumbing-industry.php",
+      "destination": "/the-future-of-plumbing-technological-advancements-impacting-sydney-plumbing-industry",
+      "permanent": true
+    },
+    {
+      "source": "/the-impact-of-sydney-coastal-location-on-plumbing-systems.php",
+      "destination": "/the-impact-of-sydney-coastal-location-on-plumbing-systems",
+      "permanent": true
+    },
+    {
+      "source": "/the-importance-of-regular-plumbing-maintenance-in-sydney.php",
+      "destination": "/the-importance-of-regular-plumbing-maintenance-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/the-role-of-sydney-plumbing-in-sustainable-home-design-lessons-from-sydneys-eco-friendly-houses.php",
+      "destination": "/the-role-of-sydney-plumbing-in-sustainable-home-design-lessons-from-sydneys-eco-friendly-houses",
+      "permanent": true
+    },
+    {
+      "source": "/toilet-drains.php",
+      "destination": "/toilet-drains",
+      "permanent": true
+    },
+    {
+      "source": "/toilet-repair.php",
+      "destination": "/toilet-repair",
+      "permanent": true
+    },
+    {
+      "source": "/ultraviolet.php",
+      "destination": "/ultraviolet",
+      "permanent": true
+    },
+    {
+      "source": "/unblock-sink-drains-sydney.php",
+      "destination": "/unblock-sink-drains-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-the-importance-of-regular-plumbing-maintenance-in-sydney.php",
+      "destination": "/understanding-the-importance-of-regular-plumbing-maintenance-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/unveiling-the-best-plumbing-services-in-sydney-your-solution-to-any-plumbing-crisis.php",
+      "destination": "/unveiling-the-best-plumbing-services-in-sydney-your-solution-to-any-plumbing-crisis",
+      "permanent": true
+    },
+    {
+      "source": "/upgrading-your-sydney-home-innovative-plumbing-fixtures-and-technologies.php",
+      "destination": "/upgrading-your-sydney-home-innovative-plumbing-fixtures-and-technologies",
+      "permanent": true
+    },
+    {
+      "source": "/water-filter.php",
+      "destination": "/water-filter",
+      "permanent": true
+    },
+    {
+      "source": "/water-filters.php",
+      "destination": "/water-filters",
+      "permanent": true
+    },
+    {
+      "source": "/water-leak-detection.php",
+      "destination": "/water-leak-detection",
+      "permanent": true
+    },
+    {
+      "source": "/water-saving-strategies-how-sydney-residents-can-conserve-water-and-reduce-bills.php",
+      "destination": "/water-saving-strategies-how-sydney-residents-can-conserve-water-and-reduce-bills",
+      "permanent": true
+    },
+    {
+      "source": "/water-treatment-systems.php",
+      "destination": "/water-treatment-systems",
+      "permanent": true
+    },
+    {
+      "source": "/what-does-an-emergency-plumber-in-sydney-do.php",
+      "destination": "/what-does-an-emergency-plumber-in-sydney-do",
+      "permanent": true
+    },
+    {
+      "source": "/what-should-you-do-in-a-gas-leak-emergency.php",
+      "destination": "/what-should-you-do-in-a-gas-leak-emergency",
+      "permanent": true
+    },
+    {
+      "source": "/when-should-you-call-a-24-hour-plumber.php",
+      "destination": "/when-should-you-call-a-24-hour-plumber",
+      "permanent": true
+    },
+    {
+      "source": "/why-high-pressure-jetting-is-the-solution-for-sydney-blocked-drains.php",
+      "destination": "/why-high-pressure-jetting-is-the-solution-for-sydney-blocked-drains",
+      "permanent": true
+    },
+    {
+      "source": "/why-should-you-always-work-with-a-licensed-sydney-plumber.php",
+      "destination": "/why-should-you-always-work-with-a-licensed-sydney-plumber",
+      "permanent": true
+    },
+    {
+      "source": "/why-you-need-a-reliable-sydney-based-plumber.php",
+      "destination": "/why-you-need-a-reliable-sydney-based-plumber",
+      "permanent": true
+    },
+    {
+      "source": "/winter-plumbing-tips-for-sydney-protecting-your-pipes-from-freezing.php",
+      "destination": "/winter-plumbing-tips-for-sydney-protecting-your-pipes-from-freezing",
+      "permanent": true
+    },
+    {
+      "source": "/your-local-household-plumber-in-sydney.php",
+      "destination": "/your-local-household-plumber-in-sydney",
+      "permanent": true
+    },
+    {
+      "source": "/your-local-sydney-plumber.php",
+      "destination": "/your-local-sydney-plumber",
+      "permanent": true
+    },
+    {
+      "source": "/your-plumbing-lifesavers-in-sydney-uncovering-top-rated-services-in-the-city.php",
+      "destination": "/your-plumbing-lifesavers-in-sydney-uncovering-top-rated-services-in-the-city",
       "permanent": true
     }
   ]
