@@ -8,7 +8,7 @@
  <br>
  Here are four reasons why you should hire a professional plumber:
  <ul><li><strong>Professional Plumbers Have the Tools Needed for The Job.</strong><br>
- Different types of pipes and fixtures require specialized tools to work on them. Typically, only trained professionals have those tools in their toolbox. For example, drain snakes are among the most common plumber tools since they allow someone to clear a clogged drain easily and quickly. However, this tool only works well on certain types of drains. If you don’t have the right tool for a job, it’s going to take much longer than it should and may damage something in the process.
+ Different types of pipes and fixtures require specialised tools to work on them. Typically, only trained professionals have those tools in their toolbox. For example, drain snakes are among the most common plumber tools since they allow someone to clear a clogged drain easily and quickly. However, this tool only works well on certain types of drains. If you don’t have the right tool for a job, it’s going to take much longer than it should and may damage something in the process.
  </li><li><strong>Reliability</strong><br>
  When you hire reliable and professional help, you’re ensuring that you’ll have someone on call 24/7 in an emergency. If an emergency arises, you can contact them right away and rest assured that they will be there as soon as possible to help get the problem fixed.
  </li></ul></p><p></p></div></div></div></div></div></div>
