@@ -1538,8 +1538,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  blocked drains cleaning Sydney,
  bathroom renovations Sydney, and many more. Hydrolink Plumbing guarantees quality
  workmanship, competitive rates and prompt service, to ensure that every customer is 100% satisfied with our work. Our qualified and
- experienced Sydney plumbers have assisted us in maintaining our 5-star reputation, making us one
- of a trusted local plumbing company. You will get the best service when you hire Hydrolink Plumbing to handle all of your
+ experienced Sydney plumbers have assisted us in maintaining our 5-star reputation, making us a
+ trusted local plumbing company. You will get the best service when you hire Hydrolink Plumbing to handle all of your
  Sydney plumbing needs.
  </div></div></div></li><li class="accordion block"><div class="acc-btn"><div class="arrow"><span class="flaticon-play-button-1"></span></div>
  Efficient Plumbing Maintenance Services
