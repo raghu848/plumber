@@ -197,7 +197,7 @@
                   <div class="logo-box">
                      <div class="logo">
                         <a href="https://hydrolinkplumbing.com.au/" title="Hydrolink Plumbing">
-                           <img src="img/logo.webp" width="175" height="90" title="Hydrolink Plumbing sydney" alt="plumbers in sydney" fetchpriority="high" decoding="async" />
+                           <img src="img/logo.webp?v=3" width="175" height="90" title="Hydrolink Plumbing sydney" alt="plumbers in sydney" fetchpriority="high" decoding="async" />
                         </a>
                      </div>
                   </div>
@@ -372,14 +372,7 @@
                                     <li><a href="air-conditioning-installation-sydney.html" title="Air Conditioning Installation">Air Conditioning Installation</a></li>
                                  </ul>
                               </li>
-                              <li class="dropdown">
-                                 <a href="emergency.html" title="Emergency Plumbing"> 24 / 7 Plumbing</a> 
-                                 <ul>
-                                    <li><a href="emergency.html" title="Emergency Plumber Sydney">Emergency Plumber Sydney</a></li>
-                                    <li><a href="sydney-plumber.html" title="Sydney Plumber">Sydney Plumber</a></li>
-                                    <li><a href="local-sydney-plumber.html" title="Local Sydney Plumber">Local Sydney Plumber</a></li>
-                                 </ul>
-                              </li>
+                              <li><a href="emergency.html" title="Emergency Plumbing"> 24 / 7 Plumbing</a></li>
                               <li class="dropdown">
                                  <a href="areas.html" title="Our Work">Service Areas</a> 
                                  <ul class="mnu-ul4">
@@ -465,7 +458,7 @@
          </div>
          <div class="sticky-header">
             <div class="auto-container clearfix">
-               <div class="logo pull-left"> <a href="https://hydrolinkplumbing.com.au/" title="Home"> <img src="img/logo.webp" width="175" height="90" alt="plumber sydney" title="plumber sydney" fetchpriority="high" decoding="async" /> </a> </div>
+               <div class="logo pull-left"> <a href="https://hydrolinkplumbing.com.au/" title="Home"> <img src="img/logo.webp?v=3" width="175" height="90" alt="plumber sydney" title="plumber sydney" fetchpriority="high" decoding="async" /> </a> </div>
                <div class="pull-right clearfix">
                   <nav class="main-menu navbar-expand-md navbar-light"> </nav>
                   <div class="contact-link"> <a href="appointment.html" class="theme-btn btn-style-three" title=" Get A Quote"><span class="btn-title"> Get A Quote</span></a> </div>
@@ -476,7 +469,7 @@
             <div class="menu-backdrop"></div>
             <div class="close-btn"><span class="icon flaticon-letter-x"></span> </div>
             <nav class="menu-box">
-               <div class="nav-logo"> <a href="https://hydrolinkplumbing.com.au/" title="plumbers sydney logo"> <img src="img/logo.webp" width="175" height="90" alt="plumbers sydney" title="Plumbers Sydney Hydrolink Plumbing" fetchpriority="high" decoding="async" /> </a> </div>
+               <div class="nav-logo"> <a href="https://hydrolinkplumbing.com.au/" title="plumbers sydney logo"> <img src="img/logo.webp?v=3" width="175" height="90" alt="plumbers sydney" title="Plumbers Sydney Hydrolink Plumbing" fetchpriority="high" decoding="async" /> </a> </div>
                <div class="menu-outer"></div>
                <div class="contact-link"> <a href="appointment.html" class="theme-btn btn-style-three" title=" Get A Quote"><span class="btn-title"> Get A Quote</span></a> </div>
                <div class="social-links">

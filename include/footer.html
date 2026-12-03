@@ -36,7 +36,7 @@
                         <div class="inner">
                             <div class="logo">
                                 <a href="/">
-                                    <img class="foot-logo-img" src="images/sydney-plumber-hydrolink-plumbing.png" alt="Sydney Plumber Hydrolink Plumbing" title="Sydney Plumber Hydrolink plumbing" loading="lazy" decoding="async">
+                                    <img width="250" height="125" style="width:220px;height:auto;background:#fff;padding:10px;border-radius:8px" class="foot-logo-img" src="img/logo.webp?v=3" alt="Sydney Plumber Hydrolink Plumbing" title="Sydney Plumber Hydrolink plumbing" loading="lazy" decoding="async">
                                 </a>
                             </div>
                             <div class="clearfix">
