@@ -46,7 +46,7 @@
 
                                 <div class="post">
                                     <figure class="post-thumb"><img src="img/cards/commercial-plumbing.webp" alt="plumber sydney" loading="lazy" decoding="async"></figure>
-                                    <h5 class="text"><a href="commercial-plumbing-sydney.html">Commercial Plumbing Sydney</a></h5>
+                                    <h5 class="text"><a href="commercial-plumbing.html">Commercial Plumbing Sydney</a></h5>
                                     <div class="info">23 Apr 2021</div>
                                 </div>
 

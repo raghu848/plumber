@@ -54,7 +54,6 @@
 
                                         <li><a href="https://www.youtube.com/channel/UCC-cqGEITBx8v3pJaRrqz6g" target="_blank"><span class="fab fa-youtube"></span></a></li>
                                         
-                                        <li><a href="https://twitter.com/hydrolinkplumbi/" target="_blank"><span class="fa fa-twitter"></span></a></li>
                                     </ul>
                                 </div>
                             </div>

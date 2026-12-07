@@ -48,6 +48,296 @@
   ],
   "redirects": [
     {
+      "source": "/say-goodbye-to-plumbing-woes-with-sydney-finest-plumbing-services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/say-goodbye-to-plumbing-woes-with-sydney-finest-plumbing-services.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/flawless-flow-sydney-premier-plumbing-services-keeping-your-pipes-in-prime-shape",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/flawless-flow-sydney-premier-plumbing-services-keeping-your-pipes-in-prime-shape.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/unveiling-the-best-plumbing-services-in-sydney-your-solution-to-any-plumbing-crisis",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/unveiling-the-best-plumbing-services-in-sydney-your-solution-to-any-plumbing-crisis.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/plumbing-services-perfected-sydney-most-trusted-plumbers-make-a-splash",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/plumbing-services-perfected-sydney-most-trusted-plumbers-make-a-splash.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-plumbing-lifesavers-in-sydney-uncovering-top-rated-services-in-the-city",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-plumbing-lifesavers-in-sydney-uncovering-top-rated-services-in-the-city.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/solving-the-plumbing-puzzle-unlocking-sydney-finest-plumbing-services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/solving-the-plumbing-puzzle-unlocking-sydney-finest-plumbing-services.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/from-drips-to-damage-expert-plumbing-services-in-sydney-to-rescue-your-home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/from-drips-to-damage-expert-plumbing-services-in-sydney-to-rescue-your-home.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-top-notch-plumbing-services-experiencing-superior-quality-and-unmatched-reliability",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-top-notch-plumbing-services-experiencing-superior-quality-and-unmatched-reliability.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/plumbers-sydney",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/plumbers-sydney.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-local-household-plumber-in-sydney",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-local-household-plumber-in-sydney.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-best-plumbing-team",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-best-plumbing-team.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-local-sydney-plumber",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-local-sydney-plumber.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/winter-plumbing-tips-for-sydney-protecting-your-pipes-from-freezing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/winter-plumbing-tips-for-sydney-protecting-your-pipes-from-freezing.(html|php)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing-sydney",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing-sydney.(html|php)",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing-services-sydney",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-plumbing-services-sydney.(html|php)",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-commercial-plumbers",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-commercial-plumbers.(html|php)",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/sydneys-commercial-plumbing-needs-services-for-businesses",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/sydneys-commercial-plumbing-needs-services-for-businesses.(html|php)",
+      "destination": "/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-sydney",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-sydney.(html|php)",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumber-sydney",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumber-sydney.(html|php)",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-best-emergency-plumbers",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-best-emergency-plumbers.(html|php)",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-services-in-sydney-what-to-expect-and-when-to-call",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-services-in-sydney-what-to-expect-and-when-to-call.(html|php)",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-services-in-sydney-what-you-need-to-know",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-plumbing-services-in-sydney-what-you-need-to-know.(html|php)",
+      "destination": "/emergency",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-plumbing-sydney",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-plumbing-sydney.(html|php)",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-prevention-sydney",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/backflow-prevention-sydney.(html|php)",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-backflow-testing",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-backflow-testing.(html|php)",
+      "destination": "/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-drains-in-sydney-causes-prevention-and-solutions",
+      "destination": "/clear-drains",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-drains-in-sydney-causes-prevention-and-solutions.(html|php)",
+      "destination": "/clear-drains",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-blocked-drain-specialists",
+      "destination": "/clear-drains",
+      "permanent": true
+    },
+    {
+      "source": "/sydney-blocked-drain-specialists.(html|php)",
+      "destination": "/clear-drains",
+      "permanent": true
+    },
+    {
+      "source": "/unblock-sink-drains-sydney",
+      "destination": "/sink-drains",
+      "permanent": true
+    },
+    {
+      "source": "/unblock-sink-drains-sydney.(html|php)",
+      "destination": "/sink-drains",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-toilet-drains-sydney",
+      "destination": "/toilet-drains",
+      "permanent": true
+    },
+    {
+      "source": "/blocked-toilet-drains-sydney.(html|php)",
+      "destination": "/toilet-drains",
+      "permanent": true
+    },
+    {
       "source": "/gas-fitters-sydney.(html|php)",
       "destination": "/gas-filter",
       "permanent": true
@@ -3448,16 +3738,6 @@
       "permanent": true
     },
     {
-      "source": "/backflow-plumbing-sydney.php",
-      "destination": "/backflow-plumbing-sydney",
-      "permanent": true
-    },
-    {
-      "source": "/backflow-prevention-sydney.php",
-      "destination": "/backflow-prevention-sydney",
-      "permanent": true
-    },
-    {
       "source": "/backflow-testing.php",
       "destination": "/backflow-testing",
       "permanent": true
@@ -3465,16 +3745,6 @@
     {
       "source": "/bathroom-renovations.php",
       "destination": "/bathroom-renovations",
-      "permanent": true
-    },
-    {
-      "source": "/blocked-drains-in-sydney-causes-prevention-and-solutions.php",
-      "destination": "/blocked-drains-in-sydney-causes-prevention-and-solutions",
-      "permanent": true
-    },
-    {
-      "source": "/blocked-toilet-drains-sydney.php",
-      "destination": "/blocked-toilet-drains-sydney",
       "permanent": true
     },
     {
@@ -3505,16 +3775,6 @@
     {
       "source": "/clear-drains.php",
       "destination": "/clear-drains",
-      "permanent": true
-    },
-    {
-      "source": "/commercial-plumbing-services-sydney.php",
-      "destination": "/commercial-plumbing-services-sydney",
-      "permanent": true
-    },
-    {
-      "source": "/commercial-plumbing-sydney.php",
-      "destination": "/commercial-plumbing-sydney",
       "permanent": true
     },
     {
@@ -3568,26 +3828,6 @@
       "permanent": true
     },
     {
-      "source": "/emergency-plumber-sydney.php",
-      "destination": "/emergency-plumber-sydney",
-      "permanent": true
-    },
-    {
-      "source": "/emergency-plumbing-services-in-sydney-what-to-expect-and-when-to-call.php",
-      "destination": "/emergency-plumbing-services-in-sydney-what-to-expect-and-when-to-call",
-      "permanent": true
-    },
-    {
-      "source": "/emergency-plumbing-services-in-sydney-what-you-need-to-know.php",
-      "destination": "/emergency-plumbing-services-in-sydney-what-you-need-to-know",
-      "permanent": true
-    },
-    {
-      "source": "/emergency-plumbing-sydney.php",
-      "destination": "/emergency-plumbing-sydney",
-      "permanent": true
-    },
-    {
       "source": "/emergency.php",
       "destination": "/emergency",
       "permanent": true
@@ -3605,16 +3845,6 @@
     {
       "source": "/five-most-annoying-plumbing-problems-and-their-solutions.php",
       "destination": "/five-most-annoying-plumbing-problems-and-their-solutions",
-      "permanent": true
-    },
-    {
-      "source": "/flawless-flow-sydney-premier-plumbing-services-keeping-your-pipes-in-prime-shape.php",
-      "destination": "/flawless-flow-sydney-premier-plumbing-services-keeping-your-pipes-in-prime-shape",
-      "permanent": true
-    },
-    {
-      "source": "/from-drips-to-damage-expert-plumbing-services-in-sydney-to-rescue-your-home.php",
-      "destination": "/from-drips-to-damage-expert-plumbing-services-in-sydney-to-rescue-your-home",
       "permanent": true
     },
     {
@@ -3998,16 +4228,6 @@
       "permanent": true
     },
     {
-      "source": "/plumbers-sydney.php",
-      "destination": "/plumbers-sydney",
-      "permanent": true
-    },
-    {
-      "source": "/plumbing-services-perfected-sydney-most-trusted-plumbers-make-a-splash.php",
-      "destination": "/plumbing-services-perfected-sydney-most-trusted-plumbers-make-a-splash",
-      "permanent": true
-    },
-    {
       "source": "/plumbing-services-sydney.php",
       "destination": "/plumbing-services-sydney",
       "permanent": true
@@ -4073,11 +4293,6 @@
       "permanent": true
     },
     {
-      "source": "/say-goodbye-to-plumbing-woes-with-sydney-finest-plumbing-services.php",
-      "destination": "/say-goodbye-to-plumbing-woes-with-sydney-finest-plumbing-services",
-      "permanent": true
-    },
-    {
       "source": "/service-terms.php",
       "destination": "/service-terms",
       "permanent": true
@@ -4118,11 +4333,6 @@
       "permanent": true
     },
     {
-      "source": "/solving-the-plumbing-puzzle-unlocking-sydney-finest-plumbing-services.php",
-      "destination": "/solving-the-plumbing-puzzle-unlocking-sydney-finest-plumbing-services",
-      "permanent": true
-    },
-    {
       "source": "/spares-&-fittings.php",
       "destination": "/spares-&-fittings",
       "permanent": true
@@ -4135,31 +4345,6 @@
     {
       "source": "/strata-property-managers.php",
       "destination": "/strata-property-managers",
-      "permanent": true
-    },
-    {
-      "source": "/sydney-backflow-testing.php",
-      "destination": "/sydney-backflow-testing",
-      "permanent": true
-    },
-    {
-      "source": "/sydney-best-emergency-plumbers.php",
-      "destination": "/sydney-best-emergency-plumbers",
-      "permanent": true
-    },
-    {
-      "source": "/sydney-best-plumbing-team.php",
-      "destination": "/sydney-best-plumbing-team",
-      "permanent": true
-    },
-    {
-      "source": "/sydney-blocked-drain-specialists.php",
-      "destination": "/sydney-blocked-drain-specialists",
-      "permanent": true
-    },
-    {
-      "source": "/sydney-commercial-plumbers.php",
-      "destination": "/sydney-commercial-plumbers",
       "permanent": true
     },
     {
@@ -4188,11 +4373,6 @@
       "permanent": true
     },
     {
-      "source": "/sydney-top-notch-plumbing-services-experiencing-superior-quality-and-unmatched-reliability.php",
-      "destination": "/sydney-top-notch-plumbing-services-experiencing-superior-quality-and-unmatched-reliability",
-      "permanent": true
-    },
-    {
       "source": "/sydney-water-quality-how-it-impacts-your-plumbing-and-what-to-do-about-it.php",
       "destination": "/sydney-water-quality-how-it-impacts-your-plumbing-and-what-to-do-about-it",
       "permanent": true
@@ -4200,11 +4380,6 @@
     {
       "source": "/sydney-water-restrictions-tips-for-conserving-water-at-home.php",
       "destination": "/sydney-water-restrictions-tips-for-conserving-water-at-home",
-      "permanent": true
-    },
-    {
-      "source": "/sydneys-commercial-plumbing-needs-services-for-businesses.php",
-      "destination": "/sydneys-commercial-plumbing-needs-services-for-businesses",
       "permanent": true
     },
     {
@@ -4268,18 +4443,8 @@
       "permanent": true
     },
     {
-      "source": "/unblock-sink-drains-sydney.php",
-      "destination": "/unblock-sink-drains-sydney",
-      "permanent": true
-    },
-    {
       "source": "/understanding-the-importance-of-regular-plumbing-maintenance-in-sydney.php",
       "destination": "/understanding-the-importance-of-regular-plumbing-maintenance-in-sydney",
-      "permanent": true
-    },
-    {
-      "source": "/unveiling-the-best-plumbing-services-in-sydney-your-solution-to-any-plumbing-crisis.php",
-      "destination": "/unveiling-the-best-plumbing-services-in-sydney-your-solution-to-any-plumbing-crisis",
       "permanent": true
     },
     {
@@ -4340,26 +4505,6 @@
     {
       "source": "/why-you-need-a-reliable-sydney-based-plumber.php",
       "destination": "/why-you-need-a-reliable-sydney-based-plumber",
-      "permanent": true
-    },
-    {
-      "source": "/winter-plumbing-tips-for-sydney-protecting-your-pipes-from-freezing.php",
-      "destination": "/winter-plumbing-tips-for-sydney-protecting-your-pipes-from-freezing",
-      "permanent": true
-    },
-    {
-      "source": "/your-local-household-plumber-in-sydney.php",
-      "destination": "/your-local-household-plumber-in-sydney",
-      "permanent": true
-    },
-    {
-      "source": "/your-local-sydney-plumber.php",
-      "destination": "/your-local-sydney-plumber",
-      "permanent": true
-    },
-    {
-      "source": "/your-plumbing-lifesavers-in-sydney-uncovering-top-rated-services-in-the-city.php",
-      "destination": "/your-plumbing-lifesavers-in-sydney-uncovering-top-rated-services-in-the-city",
       "permanent": true
     },
     {

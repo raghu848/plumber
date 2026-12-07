@@ -88,7 +88,7 @@
       <?php $__b = basename($_SERVER['SCRIPT_NAME'], '.php'); $__t = __DIR__ . '/../' . $__b . '.html'; $__ext = (isset($canonicalphp) || !is_file($__t) || filesize($__t) < 200) ? '.php' : '.html'; $__canon = 'https://hydrolinkplumbing.com.au/' . rawurlencode($__b) . $__ext; ?>
       <?php $__b = basename($_SERVER['SCRIPT_NAME'], '.php'); $__t = __DIR__ . '/../' . $__b . '.html'; $__ext = (isset($canonicalphp) || !is_file($__t) || filesize($__t) < 200) ? '.php' : '.html'; $__canon = 'https://hydrolinkplumbing.com.au/' . rawurlencode($__b) . $__ext; ?>
       <link rel="canonical" href="<?php echo $__canon; ?>"/>
-      <meta property="og:locale" content="en_US"/>
+      <meta property="og:locale" content="en_AU"/>
       <meta property="og:type" content="website"/>
       <meta property="og:title" content="<?php echo isset($metatitle) ? htmlspecialchars($metatitle, ENT_QUOTES) : 'Plumber Sydney, NSW | Plumbing Services Sydney'; ?>"/>
       <?php if (isset($metadesc)) { ?><meta property="og:description" content="<?php echo htmlspecialchars($metadesc, ENT_QUOTES); ?>"/>
@@ -341,7 +341,7 @@
                                        </ul>
                                     </li>
                                     <li class="dropdown">
-                                       <a href="gas-filter.html" title="Gas Fitter">Gas Fitter</a> 
+                                       <a href="gas-filter.html" title="Gas Filter">Gas Filter</a> 
                                        <ul>
                                           <li><a href="gas-leak.html" title="Gas Leak Detection">Gas Leak Detection</a></li>
                                        </ul>
